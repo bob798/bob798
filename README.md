@@ -18,29 +18,21 @@
 
 ## 🏗️ AI Solutions & Architecture
 
-- **[Enterprise Support Agent](https://github.com/bob798/enterprise-support-agent/tree/main/cases/refund-not-received)** – A refund support prototype with mock APIs and explicit [rules for human handoff](https://github.com/bob798/enterprise-support-agent/blob/main/cases/refund-not-received/src/agent/nodes/router.py).
-- **[Doc Q&A](https://github.com/bob798/doc-qna-openvino)** – Offline Q&A with OpenVINO. Evidence checks raised correct refusals from **2/7 to 7/7** on [these questions](https://github.com/bob798/doc-qna-openvino/blob/main/openvino/data/eval_out_of_domain.txt).
-- **[Approval-Gated Agent](https://github.com/bob798/approval-gated-agent)** – A Spring AI demo that routes file operations to approval, execution or rejection.
-- **[Enterprise AI Solutions](https://github.com/bob798/enterprise-ai-solutions)** – How I map a support team's needs to a solution and define [acceptance criteria](https://github.com/bob798/enterprise-ai-solutions/blob/main/methodology/presales-analysis.md).
+- **[Enterprise Support Agent](https://github.com/bob798/enterprise-support-agent/tree/main/cases/refund-not-received)** – A refund prototype with [human handoff rules](https://github.com/bob798/enterprise-support-agent/blob/main/cases/refund-not-received/src/agent/nodes/router.py).
+- **[Doc Q&A](https://github.com/bob798/doc-qna-openvino)** – Offline PDF search. Correct refusals rose from **2/7 to 7/7** on [this test](https://github.com/bob798/doc-qna-openvino/blob/main/openvino/data/eval_out_of_domain.txt).
 
-## 🛠️ Products & Tools
+## 🛠️ Products
 
-- **[Speakeasy](https://github.com/bob798/speakeasy)** – An English tutor that schedules a review the second time you make the same mistake. [Why twice?](https://github.com/bob798/speakeasy/blob/main/docs/adr/ADR-002-fsrs-pending-active-states.md)
-- **[雾港来电](https://github.com/bob798/rag-first-shift)** – A detective game about a chatbot, a missed ferry and an overlooked clue. [Play in Chinese →](https://wugang.bobinai.org/)
-- **[Hermes Desktop for Intel Macs](https://github.com/bob798/hermes-desktop-macos-intel)** – Unofficial macOS builds. [Latest release →](https://github.com/bob798/hermes-desktop-macos-intel/releases/latest)
-- **[AI Skill Kit](https://github.com/bob798/ai-skill-kit)** – Reusable workflows for developers. Start with the [RAG evaluator](https://github.com/bob798/ai-skill-kit/blob/main/ai-engineering/rag-evaluator/SKILL.md) to debug a wrong answer.
+- **[Speakeasy](https://github.com/bob798/speakeasy)** – An English tutor that revisits [recurring mistakes](https://github.com/bob798/speakeasy/blob/main/docs/adr/ADR-002-fsrs-pending-active-states.md).
+- **[雾港来电](https://github.com/bob798/rag-first-shift)** – Find the clue a chatbot missed. [Play in Chinese →](https://wugang.bobinai.org/)
 
-## 📚 Writing & Experiments
+## 📚 Writing & Labs
 
-- **[Learn AI Engineering](https://github.com/bob798/learn-ai-engineering)** – Interactive notes and runnable examples on RAG, agents and MCP. [Read online →](https://bob798.github.io/learn-ai-engineering/)
-- **[Bob AI Lab](https://github.com/bob798/bob-ai-lab)** – What a missing button in Speakeasy taught me about writing specs for AI coding tools.
-- **[AI Founder Interviews](https://github.com/bob798/ai-founder-interviews)** – Chinese notes on interviews with founders and researchers. [Browse →](https://bob798.github.io/ai-founder-interviews/)
-- **[Claude Code Harness Study](https://github.com/bob798/claude-code-harness-study)** – Experiments on how agents pause and resume for human approval.
+**[AI Solution Design](https://github.com/bob798/enterprise-ai-solutions/blob/main/methodology/presales-analysis.md)** · **[RAG & Agent Labs](https://bob798.github.io/learn-ai-engineering/)**
 
 ## 🤝 Open Source
 
-- **[agentest](https://github.com/srpadmanabhuni/agentest)** – Added a test for withdrawing consent while a newsletter signup is pending. [Merged PR →](https://github.com/srpadmanabhuni/agentest/pull/1494)
-- **[LM Evaluation Harness](https://github.com/EleutherAI/lm-evaluation-harness)** – Proposed tests for cache isolation across workers. [PR #5158](https://github.com/EleutherAI/lm-evaluation-harness/pull/5158)
+**[agentest](https://github.com/srpadmanabhuni/agentest)** – Added a test for revoked newsletter consent. [Merged PR →](https://github.com/srpadmanabhuni/agentest/pull/1494)
 
 ## Connect
 
